@@ -1,5 +1,4 @@
 import React, { useEffect } from 'react';
-import './MealDetail.css';
 
 interface MealDetailProps {
   meal: any;
@@ -11,6 +10,8 @@ const MealDetail: React.FC<MealDetailProps> = ({ meal }) => {
     const mainContent = document.querySelector('.main-content');
     if (mainContent) mainContent.scrollTo(0, 0);
   }, [meal]);
+
+  if (!meal) return null;
 
   const getIngredients = () => {
     const ingredients = [];
