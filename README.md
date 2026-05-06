@@ -1,73 +1,56 @@
-# React + TypeScript + Vite
+# Epicurean | Premium Meal Discovery Interface
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Epicurean is a high-end, minimalist web interface for discovering culinary masterpieces. Built with a focus on "Next Level" user experience, it features a fluid split-screen dashboard, real-time search, and a curated dual-theme system.
 
-Currently, two official plugins are available:
+![Epicurean Interface](https://img.shields.io/badge/UX-Premium-ff6b6b?style=for-the-badge)
+![Tech Stack](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)
+![Styling](https://img.shields.io/badge/CSS-Vanilla-black?style=for-the-badge&logo=css3)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **🚀 Pro-Level UX:** A side-by-side dashboard layout that allows for instant meal switching without back-and-forth navigation.
+- **🌗 Dual-Theme Mastery:** Seamlessly switch between a deep charcoal dark mode and a warm white light mode. Strictly avoids blue/violet for a unique, high-contrast aesthetic.
+- **🔍 Real-Time Discovery:** Functional search bar to filter through 290+ meals instantly by name or category.
+- **📖 Structured Recipes:** Beautifully formatted ingredient lists and step-by-step preparation guides with numbered steps.
+- **📺 Integrated Media:** Direct access to YouTube tutorials and original recipe sources within the detail view.
+- **⚡ Live API Integration:** Powered by the [FreeAPI](https://freeapi.app/) meals endpoint.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Core:** React 19 + TypeScript
+- **Build Tool:** Vite
+- **Styling:** Vanilla CSS (Custom Variable System)
+- **Icons:** Inline SVG for zero-dependency performance
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Getting Started
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Prerequisites
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- Node.js (Latest LTS recommended)
+- pnpm / npm / yarn
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### Installation
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/PunyanshSingla/freeapi-meals-listing-interface
+   ```
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+2. Install dependencies:
+   ```bash
+   pnpm install
+   ```
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+3. Start the development server:
+   ```bash
+   pnpm run dev
+   ```
+
+## 🌐 API Reference
+
+This project utilizes the **FreeAPI** Meals Listing endpoint:
+`GET https://api.freeapi.app/api/v1/public/meals`
+
+---
+
+Built with ❤️ by Punyansh Singla for a premium culinary experience.
